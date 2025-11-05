@@ -58,6 +58,75 @@ Variables
 Global Styles
 ===============
 */
+.button-group {
+  display: none;
+  gap: 1rem;
+  align-items: center;
+  margin-top: 2rem;
+}
+
+.color-select {
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  font-family: var(--ff-primary);
+  text-transform: uppercase;
+  background: var(--clr-white);
+  color: var(--clr-primary-5);
+  border: 2px solid var(--clr-primary-5);
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.color-select:hover {
+  background: var(--clr-primary-5);
+  color: var(--clr-white);
+}
+
+.color-select:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(63, 191, 251, 0.5);
+}
+
+/* Table Styles */
+.table-container {
+  margin-top: 2rem;
+  border: 1px solid var(--clr-grey-8);
+  border-radius: var(--radius);
+  overflow: hidden;
+  width: 100%;
+}
+
+.table-row {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.table-cell {
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--clr-grey-8);
+  flex: 1 1 12.5%; /* 8 columns */
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.table-header {
+  background-color: var(--clr-primary-5);
+  color: var(--clr-white);
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.stats-table {
+  margin-top: 2rem;
+  width: 50%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.stats-table .table-cell {
+  flex: 1 1 33.33%; /* 3 columns */
+}
 
 *,
 ::after,
